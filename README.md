@@ -12,18 +12,25 @@ Unzip it and double-click **G6LBQ Electronics and RF Calculators.html**. It open
 
 ## What's included
 
-19 calculators:
+24 calculators:
 
-| Basics | RF and filters | Receivers and antennas |
+| Basics and power | RF and filters | Receivers and design |
 |---|---|---|
 | Ohm's law and power | Reactance | Superhet birdie finder |
-| Series and parallel | LC resonance | dB, dBm and watts |
-| Voltage divider | Toroid turns | SWR and return loss |
-| LM2596 buck converter resistors and inductor | Ferrite transformer | Wavelength and antenna lengths |
-| Resistor colour code | L-network impedance match | Pi and T attenuator |
-| | Low-pass and band-pass filter designers | |
-| | Top-coupled band-pass filter | |
-| | Crystal ladder filter (Dishal) | |
+| Series and parallel | LC resonance | Receiver line-up: cascaded gain, noise figure and IP3 |
+| Voltage divider | Toroid turns | S-meter, dBm and microvolts (with AD8307 detector voltages) |
+| LM2596 buck converter resistors and inductor | Ferrite transformer | Si5351 frequency plan and register calculator |
+| PCB trace width for current (IPC-2221) | L-network impedance match | dB, dBm and watts |
+| Resistor colour code | Low-pass and band-pass filter designers | SWR and return loss |
+| | Top-coupled band-pass filter | Wavelength and antenna lengths |
+| | Crystal ladder filter (Dishal) | Pi and T attenuator |
+| | Pi-network PA tank | |
+
+## What's new
+
+**Version 1.1:** five new calculators: S-meter and dBm converter, receiver line-up (cascaded noise figure and IP3), Si5351 registers, Pi-network PA tank and PCB trace width.
+
+**Version 1.0:** the first offline edition, with 19 calculators.
 
 ## Online version and project write-ups
 
@@ -35,6 +42,6 @@ Write-ups of my homebrew radio projects, including the Irwell HF transceiver and
 
 The results use standard textbook formulas and ideal components. Real parts have tolerances and strays, so treat the answers as a starting point: build, measure and trim.
 
-Free to use and share.
+Free to use and share. Bug reports and ideas for new calculators are welcome: open an issue here, or send me a message on QRZ.
 
 73 de Andy G6LBQ
