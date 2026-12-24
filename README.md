@@ -12,7 +12,7 @@ Unzip it and double-click **G6LBQ Electronics and RF Calculators.html**. It open
 
 ## What's included
 
-24 calculators:
+25 calculators:
 
 | Basics and power | RF and filters | Receivers and design |
 |---|---|---|
@@ -24,9 +24,11 @@ Unzip it and double-click **G6LBQ Electronics and RF Calculators.html**. It open
 | Resistor colour code | Low-pass and band-pass filter designers | SWR and return loss |
 | | Top-coupled band-pass filter | Wavelength and antenna lengths |
 | | Crystal ladder filter (Dishal) | Pi and T attenuator |
-| | Pi-network PA tank | |
+| | Pi-network PA tank | Image frequency and IF planner |
 
 ## What's new
+
+**Version 1.2:** new image frequency and IF planner. For any IF it shows where the image, half-IF spur and IF feedthrough fall on every band, how much your front-end filter rejects them, and compares common IFs side by side.
 
 **Version 1.1:** five new calculators: S-meter and dBm converter, receiver line-up (cascaded noise figure and IP3), Si5351 registers, Pi-network PA tank and PCB trace width.
 
