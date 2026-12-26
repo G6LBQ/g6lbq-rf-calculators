@@ -12,7 +12,7 @@ Unzip it and double-click **G6LBQ Electronics and RF Calculators.html**. It open
 
 ## What's included
 
-27 calculators:
+32 calculators:
 
 | Basics and power | RF and filters | Receivers and design |
 |---|---|---|
@@ -27,9 +27,13 @@ Unzip it and double-click **G6LBQ Electronics and RF Calculators.html**. It open
 | | Pi-network PA tank | Image frequency and IF planner |
 | | Op-amp gain calculator | Op-amp audio filter designer |
 
+**RF amplifier designers:** cascode (JFET or bipolar), Norton (lossless feedback), RF feedback amplifier, parallel-pair RF amplifier, and emitter follower.
+
 Built with plain HTML, CSS and JavaScript in a single file, with no frameworks or libraries. It runs entirely in your browser, sends nothing anywhere, and you can open it in a text editor to see exactly how each calculation is done.
 
 ## What's new
+
+**Version 1.6:** five RF amplifier designers. Cascode: J310 and other JFETs or bipolar transistors under a common-base transistor, tuned or broadband load, high or low impedance (link) output, with gain, noise and IP3 estimates. Norton (lossless feedback): turns ratios, windings on toroids and binocular cores, bias for any collector current, noise and IP3. RF feedback amplifier: shunt and emitter feedback for a chosen gain with both ports matched, worked out from a model of the whole circuit. Parallel pair: the same with two transistors sharing the current, and when and why to use two. Emitter follower: terminates a filter and drives 50 Ω, with a low-impedance or matched output.
 
 **Version 1.5:** a light theme to go with the dark one, with a switch at the top of the page. It follows your computer's own light or dark setting the first time and then remembers your choice. All the schematics, graphs and results are redrawn in matching colours.
 
