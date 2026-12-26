@@ -26,8 +26,9 @@ Unzip it and double-click **G6LBQ Electronics and RF Calculators.html**. It open
 | | Crystal ladder filter (Dishal) | Pi and T attenuator |
 | | Pi-network PA tank | Image frequency and IF planner |
 | | Op-amp gain calculator | Op-amp audio filter designer |
-
-**RF amplifier designers:** cascode (JFET or bipolar), Norton (lossless feedback), RF feedback amplifier, parallel-pair RF amplifier, and emitter follower.
+| | Cascode amplifier designer | Norton amplifier designer |
+| | RF feedback amplifier designer | Parallel-pair RF amplifier designer |
+| | Emitter follower designer | |
 
 Built with plain HTML, CSS and JavaScript in a single file, with no frameworks or libraries. It runs entirely in your browser, sends nothing anywhere, and you can open it in a text editor to see exactly how each calculation is done.
 
