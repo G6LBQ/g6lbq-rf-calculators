@@ -18,8 +18,8 @@ Unzip it and double-click **G6LBQ Electronics and RF Calculators.html**. It open
 |---|---|---|
 | Ohm's law and power | Reactance | Superhet birdie finder |
 | Series and parallel | LC resonance | Receiver line-up: cascaded gain, noise figure and IP3 |
-| Voltage divider | Toroid turns | S-meter, dBm and microvolts (with AD8307 detector voltages) |
-| LM2596 buck converter resistors and inductor | Ferrite transformer | Si5351 frequency plan and register calculator |
+| Voltage divider | Toroid and binocular core turns | S-meter, dBm and microvolts (with AD8307 detector voltages) |
+| LM2596 buck converter resistors and inductor | Ferrite transformer (toroids and binocular cores) | Si5351 frequency plan and register calculator |
 | PCB trace width for current (IPC-2221) | L-network impedance match | dB, dBm and watts |
 | Resistor colour code | Low-pass and band-pass filter designers | SWR and return loss |
 | | Top-coupled band-pass filter | Wavelength and antenna lengths |
@@ -30,6 +30,8 @@ Unzip it and double-click **G6LBQ Electronics and RF Calculators.html**. It open
 Built with plain HTML, CSS and JavaScript in a single file, with no frameworks or libraries. It runs entirely in your browser, sends nothing anywhere, and you can open it in a text editor to see exactly how each calculation is done.
 
 ## What's new
+
+**Version 1.4:** binocular (two-hole) cores in the toroid turns and broadband transformer calculators, including the BN-43-2402 and BN-43-202, with half-turn options and a guide to counting turns on a binocular core. Also more cores: iron-powder toroids in mixes 1, 2, 6, 10 and 17 from T25 to T200, and 77 and 31 mix ferrite toroids.
 
 **Version 1.3:** two op-amp calculators. The gain calculator picks standard resistors for inverting, non-inverting and difference amplifiers, adds single-supply bias and coupling capacitors, and checks bandwidth, slew rate and output swing. The audio filter designer gives Sallen-Key and multiple-feedback low-pass, high-pass, SSB and CW band-pass filters, with parts for every stage and the response curve.
 
