@@ -31,6 +31,8 @@ Built with plain HTML, CSS and JavaScript in a single file, with no frameworks o
 
 ## What's new
 
+**Version 1.5:** a light theme to go with the dark one, with a switch at the top of the page. It follows your computer's own light or dark setting the first time and then remembers your choice. All the schematics, graphs and results are redrawn in matching colours.
+
 **Version 1.4:** binocular (two-hole) cores in the toroid turns and broadband transformer calculators, including the BN-43-2402 and BN-43-202, with half-turn options and a guide to counting turns on a binocular core. Also more cores: iron-powder toroids in mixes 1, 2, 6, 10 and 17 from T25 to T200, and 77 and 31 mix ferrite toroids.
 
 **Version 1.3:** two op-amp calculators. The gain calculator picks standard resistors for inverting, non-inverting and difference amplifiers, adds single-supply bias and coupling capacitors, and checks bandwidth, slew rate and output swing. The audio filter designer gives Sallen-Key and multiple-feedback low-pass, high-pass, SSB and CW band-pass filters, with parts for every stage and the response curve.
