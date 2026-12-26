@@ -12,7 +12,7 @@ Unzip it and double-click **G6LBQ Electronics and RF Calculators.html**. It open
 
 ## What's included
 
-25 calculators:
+27 calculators:
 
 | Basics and power | RF and filters | Receivers and design |
 |---|---|---|
@@ -25,8 +25,11 @@ Unzip it and double-click **G6LBQ Electronics and RF Calculators.html**. It open
 | | Top-coupled band-pass filter | Wavelength and antenna lengths |
 | | Crystal ladder filter (Dishal) | Pi and T attenuator |
 | | Pi-network PA tank | Image frequency and IF planner |
+| | Op-amp gain calculator | Op-amp audio filter designer |
 
 ## What's new
+
+**Version 1.3:** two op-amp calculators. The gain calculator picks standard resistors for inverting, non-inverting and difference amplifiers, adds single-supply bias and coupling capacitors, and checks bandwidth, slew rate and output swing. The audio filter designer gives Sallen-Key and multiple-feedback low-pass, high-pass, SSB and CW band-pass filters, with parts for every stage and the response curve.
 
 **Version 1.2:** new image frequency and IF planner. For any IF it shows where the image, half-IF spur and IF feedthrough fall on every band, how much your front-end filter rejects them, and compares common IFs side by side.
 
