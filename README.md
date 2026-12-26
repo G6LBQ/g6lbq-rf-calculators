@@ -27,6 +27,8 @@ Unzip it and double-click **G6LBQ Electronics and RF Calculators.html**. It open
 | | Pi-network PA tank | Image frequency and IF planner |
 | | Op-amp gain calculator | Op-amp audio filter designer |
 
+Built with plain HTML, CSS and JavaScript in a single file, with no frameworks or libraries. It runs entirely in your browser, sends nothing anywhere, and you can open it in a text editor to see exactly how each calculation is done.
+
 ## What's new
 
 **Version 1.3:** two op-amp calculators. The gain calculator picks standard resistors for inverting, non-inverting and difference amplifiers, adds single-supply bias and coupling capacitors, and checks bandwidth, slew rate and output swing. The audio filter designer gives Sallen-Key and multiple-feedback low-pass, high-pass, SSB and CW band-pass filters, with parts for every stage and the response curve.
